@@ -1,0 +1,121 @@
+2026-05-26T08:54:58.370+07:00  INFO 11428 --- [BT2] [restartedMain] re.bt2.Bt2Application                    : Starting Bt2Application using Java 17.0.12 with PID 11428 (C:\BTVN\IT211\SS10\Bai2\BT2\build\classes\java\main started by ADMIN in C:\BTVN\IT211\SS10\Bai2\BT2)
+2026-05-26T08:54:58.373+07:00  INFO 11428 --- [BT2] [restartedMain] re.bt2.Bt2Application                    : No active profile set, falling back to 1 default profile: "default"
+2026-05-26T08:54:58.422+07:00  INFO 11428 --- [BT2] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-05-26T08:54:58.422+07:00  INFO 11428 --- [BT2] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-05-26T08:54:59.386+07:00  INFO 11428 --- [BT2] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-05-26T08:54:59.449+07:00  INFO 11428 --- [BT2] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 52 ms. Found 3 JPA repository interfaces.
+2026-05-26T08:55:00.146+07:00  INFO 11428 --- [BT2] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-05-26T08:55:00.194+07:00  INFO 11428 --- [BT2] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-05-26T08:55:00.195+07:00  INFO 11428 --- [BT2] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.21]
+2026-05-26T08:55:00.285+07:00  INFO 11428 --- [BT2] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1862 ms
+2026-05-26T08:55:00.477+07:00  INFO 11428 --- [BT2] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-05-26T08:55:00.530+07:00  INFO 11428 --- [BT2] [restartedMain] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.2.12.Final
+2026-05-26T08:55:01.205+07:00  INFO 11428 --- [BT2] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-05-26T08:55:01.241+07:00  INFO 11428 --- [BT2] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-05-26T08:55:01.539+07:00  INFO 11428 --- [BT2] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@4bb72292
+2026-05-26T08:55:01.541+07:00  INFO 11428 --- [BT2] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-05-26T08:55:01.688+07:00  INFO 11428 --- [BT2] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/order?createDatabaseIfNotExist=true&useSSL=false&serverTimezone=Asia/Ho_Chi_Minh]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.44
+	Default catalog/schema: order/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-05-26T08:55:02.783+07:00  INFO 11428 --- [BT2] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-05-26T08:55:03.350+07:00  INFO 11428 --- [BT2] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-05-26T08:55:03.561+07:00  INFO 11428 --- [BT2] [restartedMain] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-05-26T08:55:03.939+07:00  WARN 11428 --- [BT2] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-05-26T08:55:04.140+07:00 DEBUG 11428 --- [BT2] [restartedMain] s.w.s.m.m.a.RequestMappingHandlerMapping : 6 mappings in 'requestMappingHandlerMapping'
+2026-05-26T08:55:04.175+07:00 DEBUG 11428 --- [BT2] [restartedMain] o.s.w.s.handler.SimpleUrlHandlerMapping  : Patterns [/webjars/**, /**] in 'resourceHandlerMapping'
+2026-05-26T08:55:04.210+07:00 DEBUG 11428 --- [BT2] [restartedMain] s.w.s.m.m.a.RequestMappingHandlerAdapter : ControllerAdvice beans: 0 @ModelAttribute, 0 @InitBinder, 2 RequestBodyAdvice, 1 ResponseBodyAdvice
+2026-05-26T08:55:04.286+07:00 DEBUG 11428 --- [BT2] [restartedMain] .m.m.a.ExceptionHandlerExceptionResolver : ControllerAdvice beans: 0 @ExceptionHandler, 1 ResponseBodyAdvice
+2026-05-26T08:55:04.478+07:00  INFO 11428 --- [BT2] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-05-26T08:55:04.485+07:00  INFO 11428 --- [BT2] [restartedMain] re.bt2.Bt2Application                    : Started Bt2Application in 6.674 seconds (process running for 8.355)
+2026-05-26T08:55:07.888+07:00  INFO 11428 --- [BT2] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-05-26T08:55:07.969+07:00  INFO 11428 --- [BT2] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-05-26T08:55:07.972+07:00  INFO 11428 --- [BT2] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-05-26T08:55:07.976+07:00  INFO 11428 --- [BT2] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-05-26T08:55:07.983+07:00  INFO 11428 --- [BT2] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-05-26T08:55:29.563+07:00  INFO 17060 --- [BT2] [restartedMain] re.bt2.Bt2Application                    : Starting Bt2Application using Java 17.0.12 with PID 17060 (C:\BTVN\IT211\SS10\Bai2\BT2\build\classes\java\main started by ADMIN in C:\BTVN\IT211\SS10\Bai2\BT2)
+2026-05-26T08:55:29.567+07:00  INFO 17060 --- [BT2] [restartedMain] re.bt2.Bt2Application                    : No active profile set, falling back to 1 default profile: "default"
+2026-05-26T08:55:29.626+07:00  INFO 17060 --- [BT2] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-05-26T08:55:29.626+07:00  INFO 17060 --- [BT2] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-05-26T08:55:30.550+07:00  INFO 17060 --- [BT2] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-05-26T08:55:30.623+07:00  INFO 17060 --- [BT2] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 64 ms. Found 3 JPA repository interfaces.
+2026-05-26T08:55:33.180+07:00  INFO 17060 --- [BT2] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-05-26T08:55:33.213+07:00  INFO 17060 --- [BT2] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-05-26T08:55:33.214+07:00  INFO 17060 --- [BT2] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.21]
+2026-05-26T08:55:33.323+07:00  INFO 17060 --- [BT2] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 3696 ms
+2026-05-26T08:55:33.706+07:00  INFO 17060 --- [BT2] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-05-26T08:55:33.875+07:00  INFO 17060 --- [BT2] [restartedMain] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.2.12.Final
+2026-05-26T08:55:36.047+07:00  INFO 17060 --- [BT2] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-05-26T08:55:36.158+07:00  INFO 17060 --- [BT2] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-05-26T08:55:36.661+07:00  INFO 17060 --- [BT2] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@41936004
+2026-05-26T08:55:36.673+07:00  INFO 17060 --- [BT2] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-05-26T08:55:37.075+07:00  INFO 17060 --- [BT2] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/order?createDatabaseIfNotExist=true&useSSL=false&serverTimezone=Asia/Ho_Chi_Minh]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.44
+	Default catalog/schema: order/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-05-26T08:55:40.135+07:00  INFO 17060 --- [BT2] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-05-26T08:55:40.473+07:00  INFO 17060 --- [BT2] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-05-26T08:55:40.699+07:00  INFO 17060 --- [BT2] [restartedMain] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-05-26T08:55:41.540+07:00  WARN 17060 --- [BT2] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-05-26T08:55:42.134+07:00 DEBUG 17060 --- [BT2] [restartedMain] s.w.s.m.m.a.RequestMappingHandlerMapping : 6 mappings in 'requestMappingHandlerMapping'
+2026-05-26T08:55:42.177+07:00 DEBUG 17060 --- [BT2] [restartedMain] o.s.w.s.handler.SimpleUrlHandlerMapping  : Patterns [/webjars/**, /**] in 'resourceHandlerMapping'
+2026-05-26T08:55:42.216+07:00 DEBUG 17060 --- [BT2] [restartedMain] s.w.s.m.m.a.RequestMappingHandlerAdapter : ControllerAdvice beans: 0 @ModelAttribute, 0 @InitBinder, 2 RequestBodyAdvice, 1 ResponseBodyAdvice
+2026-05-26T08:55:42.356+07:00 DEBUG 17060 --- [BT2] [restartedMain] .m.m.a.ExceptionHandlerExceptionResolver : ControllerAdvice beans: 0 @ExceptionHandler, 1 ResponseBodyAdvice
+2026-05-26T08:55:42.731+07:00  INFO 17060 --- [BT2] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-05-26T08:55:42.750+07:00  INFO 17060 --- [BT2] [restartedMain] re.bt2.Bt2Application                    : Started Bt2Application in 13.875 seconds (process running for 14.877)
+2026-05-26T08:55:58.899+07:00  INFO 17060 --- [BT2] [http-nio-8080-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-05-26T08:55:58.899+07:00  INFO 17060 --- [BT2] [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-05-26T08:55:58.900+07:00 DEBUG 17060 --- [BT2] [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Detected StandardServletMultipartResolver
+2026-05-26T08:55:58.900+07:00 DEBUG 17060 --- [BT2] [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Detected AcceptHeaderLocaleResolver
+2026-05-26T08:55:58.903+07:00 DEBUG 17060 --- [BT2] [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Detected org.springframework.web.servlet.view.DefaultRequestToViewNameTranslator@2e74e71
+2026-05-26T08:55:58.904+07:00 DEBUG 17060 --- [BT2] [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Detected org.springframework.web.servlet.support.SessionFlashMapManager@11c9469d
+2026-05-26T08:55:58.905+07:00 DEBUG 17060 --- [BT2] [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : enableLoggingRequestDetails='false': request parameters and headers will be masked to prevent unsafe logging of potentially sensitive data
+2026-05-26T08:55:58.906+07:00  INFO 17060 --- [BT2] [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 5 ms
+2026-05-26T08:55:58.925+07:00 DEBUG 17060 --- [BT2] [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : POST "/api/users", parameters={}
+2026-05-26T08:55:58.948+07:00 DEBUG 17060 --- [BT2] [http-nio-8080-exec-2] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to re.bt2.controller.UserController#createUser(User)
+2026-05-26T08:55:59.206+07:00 DEBUG 17060 --- [BT2] [http-nio-8080-exec-2] m.m.a.RequestResponseBodyMethodProcessor : Read "application/json;charset=UTF-8" to [User(id=null, username=admin, email=admin@gmail.com)]
+2026-05-26T08:55:59.472+07:00 DEBUG 17060 --- [BT2] [http-nio-8080-exec-2] m.m.a.RequestResponseBodyMethodProcessor : Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2026-05-26T08:55:59.474+07:00 DEBUG 17060 --- [BT2] [http-nio-8080-exec-2] m.m.a.RequestResponseBodyMethodProcessor : Writing [User(id=1, username=admin, email=admin@gmail.com)]
+2026-05-26T08:55:59.560+07:00 DEBUG 17060 --- [BT2] [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2026-05-26T08:56:14.317+07:00 DEBUG 17060 --- [BT2] [http-nio-8080-exec-3] o.s.web.servlet.DispatcherServlet        : POST "/api/accounts", parameters={}
+2026-05-26T08:56:14.320+07:00 DEBUG 17060 --- [BT2] [http-nio-8080-exec-3] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to re.bt2.controller.AccountController#create(CreateAccountRequest)
+2026-05-26T08:56:14.379+07:00 DEBUG 17060 --- [BT2] [http-nio-8080-exec-3] m.m.a.RequestResponseBodyMethodProcessor : Read "application/json;charset=UTF-8" to [CreateAccountRequest(userId=1, balance=5000.0)]
+2026-05-26T08:56:14.527+07:00  INFO 17060 --- [BT2] [http-nio-8080-exec-3] re.bt2.service.AccountService            : Tạo tài khoản thành công cho userId=1, balance=5000.0
+2026-05-26T08:56:14.528+07:00 DEBUG 17060 --- [BT2] [http-nio-8080-exec-3] m.m.a.RequestResponseBodyMethodProcessor : Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2026-05-26T08:56:14.530+07:00 DEBUG 17060 --- [BT2] [http-nio-8080-exec-3] m.m.a.RequestResponseBodyMethodProcessor : Writing [UserAccount(id=1, user=User(id=1, username=admin, email=admin@gmail.com), balance=5000.0)]
+2026-05-26T08:56:14.546+07:00 DEBUG 17060 --- [BT2] [http-nio-8080-exec-3] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2026-05-26T08:56:28.002+07:00 DEBUG 17060 --- [BT2] [http-nio-8080-exec-4] o.s.web.servlet.DispatcherServlet        : POST "/api/orders", parameters={}
+2026-05-26T08:56:28.005+07:00 DEBUG 17060 --- [BT2] [http-nio-8080-exec-4] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to re.bt2.controller.OrderController#create(CreateOrderRequest)
+2026-05-26T08:56:28.018+07:00 DEBUG 17060 --- [BT2] [http-nio-8080-exec-4] m.m.a.RequestResponseBodyMethodProcessor : Read "application/json;charset=UTF-8" to [CreateOrderRequest(userId=1, totalAmount=1000.0)]
+2026-05-26T08:56:28.049+07:00  INFO 17060 --- [BT2] [http-nio-8080-exec-4] re.bt2.service.OrderService              : Tạo order thành công: orderId=1, userId=1, amount=1000.0
+2026-05-26T08:56:28.050+07:00 DEBUG 17060 --- [BT2] [http-nio-8080-exec-4] m.m.a.RequestResponseBodyMethodProcessor : Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2026-05-26T08:56:28.052+07:00 DEBUG 17060 --- [BT2] [http-nio-8080-exec-4] m.m.a.RequestResponseBodyMethodProcessor : Writing [Order(id=1, user=User(id=1, username=admin, email=admin@gmail.com), totalAmount=1000.0, status=PENDI (truncated)...]
+2026-05-26T08:56:28.056+07:00 DEBUG 17060 --- [BT2] [http-nio-8080-exec-4] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2026-05-26T08:56:40.257+07:00 DEBUG 17060 --- [BT2] [http-nio-8080-exec-5] o.s.web.servlet.DispatcherServlet        : POST "/api/payment/pay", parameters={}
+2026-05-26T08:56:40.267+07:00 DEBUG 17060 --- [BT2] [http-nio-8080-exec-5] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to re.bt2.controller.PaymentController#pay(PaymentRequest)
+2026-05-26T08:56:40.279+07:00 DEBUG 17060 --- [BT2] [http-nio-8080-exec-5] m.m.a.RequestResponseBodyMethodProcessor : Read "application/json;charset=UTF-8" to [PaymentRequest(userId=1, orderId=1, amount=1000.0)]
+2026-05-26T08:56:41.731+07:00  INFO 17060 --- [BT2] [http-nio-8080-exec-5] re.bt2.service.PaymentService            : Thanh toán thành công: orderId=1, userId=1, amount=1000.0
+2026-05-26T08:56:41.783+07:00 DEBUG 17060 --- [BT2] [http-nio-8080-exec-5] m.m.a.RequestResponseBodyMethodProcessor : Using 'text/plain', given [*/*] and supported [text/plain, */*, application/json, application/*+json]
+2026-05-26T08:56:41.790+07:00 DEBUG 17060 --- [BT2] [http-nio-8080-exec-5] m.m.a.RequestResponseBodyMethodProcessor : Writing ["Thanh toán thành công"]
+2026-05-26T08:56:41.801+07:00 DEBUG 17060 --- [BT2] [http-nio-8080-exec-5] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2026-05-26T08:57:10.790+07:00  INFO 17060 --- [BT2] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-05-26T08:57:10.859+07:00  INFO 17060 --- [BT2] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-05-26T08:57:10.863+07:00  INFO 17060 --- [BT2] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-05-26T08:57:10.866+07:00  INFO 17060 --- [BT2] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-05-26T08:57:10.875+07:00  INFO 17060 --- [BT2] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
